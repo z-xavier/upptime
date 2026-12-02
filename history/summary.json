@@ -32,7 +32,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "57.70%",
+    "uptimeYear": "57.73%",
     "time": 259,
     "timeDay": 267,
     "timeWeek": 263,
@@ -226,11 +226,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.zxavier.com.ico",
     "slug": "gitea",
     "status": "down",
-    "uptime": "98.03%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.30%",
-    "uptimeYear": "98.63%",
+    "uptime": "98.02%",
+    "uptimeDay": "89.03%",
+    "uptimeWeek": "98.43%",
+    "uptimeMonth": "98.94%",
+    "uptimeYear": "98.60%",
     "time": 397,
     "timeDay": 129,
     "timeWeek": 294,
@@ -263,7 +263,8 @@
       "2026-10-11": 373,
       "2026-10-12": 426,
       "2026-11-17": 297,
-      "2026-11-16": 9
+      "2026-11-16": 9,
+      "2026-12-02": 158
     }
   },
   {
@@ -283,7 +284,7 @@
     "timeMonth": 141,
     "timeYear": 164,
     "dailyMinutesDown": {
-      "2026-12-02": 1080,
+      "2026-12-02": 1238,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -667,7 +668,7 @@
     "timeMonth": 186,
     "timeYear": 162,
     "dailyMinutesDown": {
-      "2026-12-02": 1080,
+      "2026-12-02": 1238,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
