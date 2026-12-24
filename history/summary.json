@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.79%",
     "time": 229,
-    "timeDay": 274,
-    "timeWeek": 238,
-    "timeMonth": 225,
+    "timeDay": 283,
+    "timeWeek": 242,
+    "timeMonth": 227,
     "timeYear": 226,
     "dailyMinutesDown": {
       "2026-01-22": 613,
@@ -32,11 +32,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.31%",
-    "time": 260,
-    "timeDay": 456,
-    "timeWeek": 356,
-    "timeMonth": 342,
+    "uptimeYear": "63.58%",
+    "time": 261,
+    "timeDay": 429,
+    "timeWeek": 389,
+    "timeMonth": 345,
     "timeYear": 281,
     "dailyMinutesDown": {
       "2026-05-06": 61,
@@ -172,7 +172,6 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
       "2026-08-06": 138
     }
   },
@@ -188,9 +187,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.79%",
     "time": 221,
-    "timeDay": 282,
+    "timeDay": 260,
     "timeWeek": 240,
-    "timeMonth": 235,
+    "timeMonth": 236,
     "timeYear": 232,
     "dailyMinutesDown": {
       "2026-01-22": 613,
@@ -211,9 +210,9 @@
     "uptimeMonth": "96.45%",
     "uptimeYear": "98.39%",
     "time": 405,
-    "timeDay": 380,
+    "timeDay": 426,
     "timeWeek": 361,
-    "timeMonth": 524,
+    "timeMonth": 521,
     "timeYear": 425,
     "dailyMinutesDown": {
       "2025-12-28": 244,
@@ -251,18 +250,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/image.zxavier.com.ico",
     "slug": "lychee",
     "status": "down",
-    "uptime": "51.72%",
+    "uptime": "51.69%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 169,
-    "timeDay": 208,
-    "timeWeek": 155,
-    "timeMonth": 154,
+    "timeDay": 206,
+    "timeWeek": 157,
+    "timeMonth": 156,
     "timeYear": 164,
     "dailyMinutesDown": {
-      "2026-12-23": 312,
+      "2026-12-24": 318,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -625,8 +625,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -635,18 +634,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/drive.zxavier.com.ico",
     "slug": "drive",
     "status": "down",
-    "uptime": "70.87%",
+    "uptime": "70.83%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 174,
-    "timeDay": 176,
-    "timeWeek": 151,
-    "timeMonth": 152,
+    "time": 173,
+    "timeDay": 213,
+    "timeWeek": 155,
+    "timeMonth": 154,
     "timeYear": 161,
     "dailyMinutesDown": {
-      "2026-12-23": 312,
+      "2026-12-24": 318,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1009,8 +1009,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   }
 ]
